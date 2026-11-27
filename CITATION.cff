@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite this resource and its associated data record when using the data or code."
+type: software
+title: "Analysis code for Rainfall adjustment and reference uncertainty in SDG 15.3.1 assessments in northern Algeria"
+version: 1.1.0
+license: MIT
+authors:
+  - family-names: "Gana"
+    given-names: "Mohamed"
+    affiliation: "Laboratory of Development and Valorization of Phytogenetic Resources, Department of Ecology and Environment, Faculty of Nature and Life Sciences, Frères Mentouri – Constantine 1 University, P.O. Box 325, Route de Aïn El Bey, 25017 Constantine, Algeria."
+    orcid: "https://orcid.org/0000-0003-0775-6954"
+  - family-names: "Meliani"
+    given-names: "Aziz"
+    affiliation: "Laboratory of Development and Valorization of Phytogenetic Resources, Department of Ecology and Environment, Faculty of Nature and Life Sciences, Frères Mentouri – Constantine 1 University, P.O. Box 325, Route de Aïn El Bey, 25017 Constantine, Algeria."
+  - family-names: "Zeghdani"
+    given-names: "Zouhir"
+    affiliation: "Laboratory of Development and Valorization of Phytogenetic Resources, Department of Ecology and Environment, Faculty of Nature and Life Sciences, Frères Mentouri – Constantine 1 University, P.O. Box 325, Route de Aïn El Bey, 25017 Constantine, Algeria."
+    orcid: "https://orcid.org/0000-0002-4721-4001"
+  - family-names: "Touaba"
+    given-names: "Chaima"
+    affiliation: "Territorial Planning Research Centre (CRAT), Zouaghi Slimane Campus, Ain El Bey Road, Constantine, Algeria."
+    orcid: "https://orcid.org/0009-0004-8199-7769"
+
+repository-code: https://github.com/ganamohammed-ai/algeria-rainfall-adjustment-reference-uncertainty
+references:
+  - type: data
+    title: "Data supporting rainfall adjustment and reference uncertainty in northern Algeria"
+    doi: 10.5281/zenodo.24590871

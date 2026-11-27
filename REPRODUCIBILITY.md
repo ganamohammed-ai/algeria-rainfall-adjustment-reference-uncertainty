@@ -1,0 +1,11 @@
+# Reproduction scope
+
+The portable agreement calculation was executed against the deposited comprehensive Excel and independently checked nine expected estimates. The portable Excel-reading script was executed against all nine expected estimates. The original raster and model pipelines were not rerun for this deposit.
+
+For raster analyses, configure the SETTINGS blocks in `legacy_qgis` for the local MODIS NDVI and valid-period mosaics, CHIRPS rainfall, commune boundaries, GLC land cover, SoilGrids and TerraClimate data. Existing scripts are designed for the QGIS Python editor or an equivalent GDAL/NumPy environment. The workflow order follows script numbering: land cover, productivity, SOC, integration, predictor extraction, then driver models. The final sensitivity script imports the original productivity script and requires its full intermediate rasters and original MODIS stack, which are not all included in the compact data deposit.
+
+Driver scripts need NumPy, pandas, scikit-learn, SciPy, matplotlib and a compiled custom TreeSHAP library. In `legacy_drivers`, the original `treeshap.py` loads `libtreeshap.so`. On a suitable Linux system a starting build command is `cc -O3 -fPIC -shared -fopenmp treeshap.c -o libtreeshap.so -lm`; then run `test_treeshap.py` before fitting models. This native-library build was not executed in the current Windows packaging environment. Configure SRC/OUT and run from that directory; output-generation scripts read the fitted model artifacts. A Windows native build requires adapting the shared-library filename and compiler settings. Unversioned optional dependencies are not a lockfile for the original analysis environment.
+
+The released predictor sample and summary tables permit inspection of model inputs and reported outputs. The large raw stacks, intermediate continuous rasters, trained pickle files and satellite screenshots are not redistributed. Exact full-workflow reproduction requires those source inputs and local configuration; do not label the entire workflow as tested from this compact archive alone.
+
+The final release contains the 1,850-location Excel reference only, without duplicate reference CSVs or imagery. The separate 300-cell productivity validation point files are excluded at the authors’ request; its aggregate tables do not permit full point-level reproduction.
